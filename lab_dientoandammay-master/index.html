@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Terraform Lab - KHANG</title>
+    <style>
+      body {
+        font-family: Arial;
+        margin: 40px;
+        background: #f4f6f9;
+      }
+      h1 {
+        color: #2c3e50;
+      }
+      h2 {
+        color: #2980b9;
+      }
+      .box {
+        background: white;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>BÁO CÁO TERRAFORM LAB</h1>
+
+    <div class="box">
+      <p><b>Họ tên:</b> TRẦN GIA KHANG </p>
+      <p><b>Nhóm:</b> 04</p>
+      <p><b>Môn học:</b> Cloud / DevOps</p>
+    </div>
+
+    <div class="box">
+      <h2>Bài A: Terraform với VirtualBox</h2>
+      <p>- Sử dụng Terraform kết hợp Vagrant để tạo 2 máy ảo</p>
+      <p>- Tên máy ảo:</p>
+      <ul>
+        <li>VM_KHANG_1</li>
+        <li>VM_KHANG_2</li>
+      </ul>
+      <p>- Cấu hình:</p>
+      <ul>
+        <li>CPU: 2</li>
+        <li>RAM: 16GB</li>
+      </ul>
+      <p>- Image sử dụng: Ubuntu</p>
+    </div>
+
+    <div class="box">
+      <h2>Bài B1: Docker - 1 Container NGINX</h2>
+      <p>- Tạo 1 container NGINX bằng Terraform</p>
+      <p>- Tên container: CON_NGINX_VAA_MAY_KHANG</p>
+      <p>- Port: 8081</p>
+      <p>- Kết quả: Truy cập được trang NGINX</p>
+    </div>
+
+    <div class="box">
+      <h2>Bài B2: Docker - 6 Container</h2>
+      <p>- Tạo 6 container cùng lúc bằng Terraform</p>
+      <ul>
+        <li>CON_NGINX_VAA_MAY_KHANG-1 → Port 8081</li>
+        <li>CON_NGINX_VAA_MAY_KHANG-2 → Port 8082</li>
+        <li>CON_NGINX_VAA_MAY_KHANG-3 → Port 8083</li>
+        <li>CON_NGINX_VAA_MAY_KHANG-4 → Port 8084</li>
+        <li>CON_NGINX_VAA_MAY_KHANG-5 → Port 8085</li>
+        <li>CON_NGINX_VAA_MAY_KHANG-6 → Port 8086</li>
+      </ul>
+      <p>- Mỗi container chạy độc lập với port khác nhau</p>
+    </div>
+
+    <div class="box">
+      <h2>Bài B3: Deploy Web từ GitHub</h2>
+      <p>- Sử dụng Terraform tạo container NGINX</p>
+      <p>- Mount thư mục từ GitHub vào container</p>
+      <p>- Trang web này chính là kết quả của bài B3</p>
+    </div>
+
+    <div class="box">
+      <h2>Nhận xét</h2>
+      <p>- Terraform giúp tự động hóa việc triển khai</p>
+      <p>- Docker nhanh hơn VirtualBox</p>
+      <p>- Dễ dàng mở rộng hệ thống</p>
+    </div>
+  </body>
+</html>
